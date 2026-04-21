@@ -1,0 +1,45 @@
+# Environment files
+.env
+.env.local
+.env.production
+
+# Virtual environment
+.venv/
+venv/
+.venv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model cache (optional - can be large)
+# models/
+# .cache/
+
+# Logs
+*.log
+logs/
+api.log
+
+# Claude Code
+.claude/
+
+# uv lock file
+uv.lock

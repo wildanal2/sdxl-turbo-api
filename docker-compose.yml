@@ -1,0 +1,20 @@
+services:
+  sdxl-turbo-api:
+    build: .
+    container_name: sdxl-turbo-api
+    ports:
+      - "17999:17999"
+    volumes:
+      - ./models:/app/models
+    env_file:
+      - .env
+    restart: unless-stopped
+
+    # Uncomment block di bawah jika punya NVIDIA GPU + nvidia-container-toolkit
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]
